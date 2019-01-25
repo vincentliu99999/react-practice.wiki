@@ -61,6 +61,8 @@ state 與 props 相似，但為 `private`，由 component 操作，在 class con
 
 建議給每個 item 獨特的 id，使用 index 是最後手段(不建議使用，因會影響效能及搞亂 component state)
 
+## Form - controlled component
+
 ## Tools
 
 * https://babeljs.io
