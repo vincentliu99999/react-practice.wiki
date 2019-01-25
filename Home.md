@@ -21,6 +21,12 @@ http://localhost:3000/
 * src 裡放 css, js
   * index.js 為 entry point
 
+## Component
+
+可接收 `props`，利用 `render` 回傳 view(React element) [轉換 smaple](https://babeljs.io/repl/#?presets=react&code_lz=DwEwlgbgBAxgNgQwM5IHIILYFMC8AiJACwHsAHUsAOwHMBaOMJAFzwD4AoKKYQgRlYDKJclWpQAMoyZQAZsQBOUAN6l5ZJADpKmLAF9gAej4cuwAK5wTXbg1YBJSswTV5mQ7c7XgtgOqEETEgAguTuYFamtgDyMBZmSGFWhhYchuAQrADc7EA)
+
+`props`: parent to child
+
 ## Tools
 
 https://babeljs.io
