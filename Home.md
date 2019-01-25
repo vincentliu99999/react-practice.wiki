@@ -7,7 +7,7 @@ npm start
 
 http://localhost:3000/
 
-## JSX
+## [JSX](https://react.docschina.org/docs/introducing-jsx.html)
 
 * css 要用 `className` `<div className="App">` => `<div class="App">`
 * componet class 要大寫
