@@ -16,7 +16,7 @@ http://localhost:3000/
 ## 目錄結構
 
 * public/index.html 為頁面模版，組件透過 `ReactDOM.render` 畫到 `root`
-* src
+* src 裡放 css, js
   * index.js 為 entry point
 
 ## Tools
