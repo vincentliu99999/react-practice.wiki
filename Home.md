@@ -9,7 +9,7 @@ npm start
 
 http://localhost:3000/
 
-隱藏 view 可以 return `null`，component lifecycle 不會被驅動
+隱藏 view 可以 return `null`，component lifecycle 不受影響
 
 ## [JSX](https://react.docschina.org/docs/introducing-jsx.html)
 
