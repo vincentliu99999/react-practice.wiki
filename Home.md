@@ -5,7 +5,9 @@ cd react-practice
 npm start
 ```
 
-JSX
+http://localhost:3000/
+
+## JSX
 
 * css 要用 `className` `<div className="App">` => `<div class="App">`
 * componet class 要大寫
