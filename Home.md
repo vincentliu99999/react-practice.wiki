@@ -31,6 +31,13 @@ http://localhost:3000/
 
 state 與 props 相似，但為 `private`，由 component 操作，在 class constructor 可給與預設值
 
+* componentWillMount: component render 到 DOM 前
+* componentDidMount: render 後
+* componentWillUnmount: component 移除後
+* componentWillUpdate: component 更新前
+* componentDidUpdate: component 更新後
+* shouldComponentUpdate: return true, DOM 才會更新
+
 ## Tools
 
 https://babeljs.io
