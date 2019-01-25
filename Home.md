@@ -39,12 +39,12 @@ state 與 props 相似，但為 `private`，由 component 操作，在 class con
 
 ### Lifecycle
 
-* componentWillMount: component render 到 DOM 前
-* componentDidMount: render 後
-* componentWillUnmount: component 移除後
-* componentWillUpdate: component 更新前
-* componentDidUpdate: component 更新後
-* shouldComponentUpdate: return true, DOM 才會更新
+* componentWillMount: render 到 DOM 前
+* componentDidMount: render 到 DOM 後
+* componentWillUnmount: 移除後
+* componentWillUpdate: 更新前
+* componentDidUpdate: 更新後
+* shouldComponentUpdate: return true 時, DOM 才會更新
 
 ## Tools
 
