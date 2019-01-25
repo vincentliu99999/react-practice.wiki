@@ -46,6 +46,13 @@ state 與 props 相似，但為 `private`，由 component 操作，在 class con
 * componentDidUpdate: 更新後
 * shouldComponentUpdate: return true 時, DOM 才會更新
 
+## 事件
+
+* React 使用 camelCase 命名方式
+* JSX 傳 function 作為 event handler 而非字串
+* 阻止預設行為必須呼叫 `preventDefault`，不能 `return false`
+* render 時提供 listener，不用在使用 `addEventListener`
+
 ## Tools
 
 * https://babeljs.io
