@@ -13,6 +13,8 @@ http://localhost:3000/
 * componet class 要大寫
 * HTML tag 要小寫
 
+[Introducing JSX](https://reactjs.org/docs/introducing-jsx.html)
+
 ## 目錄結構
 
 * public/index.html 為頁面模版，組件透過 `ReactDOM.render` 畫到 `root`
