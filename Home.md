@@ -57,6 +57,10 @@ state 與 props 相似，但為 `private`，由 component 操作，在 class con
 * 阻止預設行為必須呼叫 `preventDefault`，不能 `return false`
 * render 時提供 listener，不用在使用 `addEventListener`
 
+## Lists and Keys
+
+建議給每個 item 獨特的 id，使用 index 是最後手段(不建議使用，因會影響效能及搞亂 component state)
+
 ## Tools
 
 * https://babeljs.io
