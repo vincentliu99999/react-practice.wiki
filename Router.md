@@ -4,4 +4,4 @@
 npm install react-router-dom
 ```
 
-Link state object
+Link state object `this.props.location.state`
