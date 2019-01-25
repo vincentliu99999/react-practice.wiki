@@ -11,6 +11,14 @@ JSX
 * componet class 要大寫
 * HTML tag 要小寫
 
+## 目錄結構
+
+public/index.html 為頁面模版，組件透過 `ReactDOM.render` 畫到 `root`
+
+src
+
+* index.js 為 entry point
+
 ## Tools
 
 https://babeljs.io
