@@ -9,7 +9,7 @@ http://localhost:3000/
 
 ## [JSX](https://react.docschina.org/docs/introducing-jsx.html)
 
-* css 要用 `className` `<div className="App">` => `<div class="App">`
+* css class 要用 `className` JSX 會轉換 `<div className="App">` => `<div class="App">`
 * componet class 要大寫
 * HTML tag 要小寫
 
