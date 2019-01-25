@@ -63,7 +63,7 @@ state 與 props 相似，但為 `private`，由 component 操作，在 class con
 
 ## Form - controlled component
 
-透過 `setState()` 更新
+透過 `setState()` 更新，uncontrolled component 不適用(ex: file)
 
 ## Tools
 
