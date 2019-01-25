@@ -1,3 +1,5 @@
+React 筆記
+
 ```shell
 npm install -g create-react-app
 create-react-app react-practice
@@ -6,6 +8,8 @@ npm start
 ```
 
 http://localhost:3000/
+
+隱藏 view 可以 return `null`
 
 ## [JSX](https://react.docschina.org/docs/introducing-jsx.html)
 
