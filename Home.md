@@ -27,6 +27,10 @@ http://localhost:3000/
 
 `props`: parent to child
 
+## State and Lifecycle
+
+state 與 props 相似，但為 `private`，由 component 操作，在 class constructor 可給與預設值
+
 ## Tools
 
 https://babeljs.io
