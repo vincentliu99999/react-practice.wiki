@@ -31,11 +31,13 @@ http://localhost:3000/
 
 state 與 props 相似，但為 `private`，由 component 操作，在 class constructor 可給與預設值
 
-state 注意事項
+### state 注意事項
 
 * 必須使用 `this.setState` 而非 `this.state.comment`，`this.state` 只能在 constructor 使用
 * 用非同步方式 `setState`
 * state 可個別更新，React 會合並 Object
+
+### Lifecycle
 
 * componentWillMount: component render 到 DOM 前
 * componentDidMount: render 後
