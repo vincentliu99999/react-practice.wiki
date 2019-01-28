@@ -1,5 +1,8 @@
 React 筆記
 
+- https://reactjs.org/docs/getting-started.html
+- https://reactjs.org/tutorial/tutorial.html
+
 ```shell
 npm install -g create-react-app
 create-react-app react-practice
