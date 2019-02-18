@@ -12,7 +12,8 @@ npm start
 
 http://localhost:3000/
 
-隱藏 view 可以 return `null`，component lifecycle 不受影響
+* 隱藏 view 可以 return `null`，component lifecycle 不受影響
+* 通常只會有一個 root DOM
 
 ## [JSX](https://react.docschina.org/docs/introducing-jsx.html)
 
