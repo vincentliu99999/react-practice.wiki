@@ -36,6 +36,7 @@ http://localhost:3000/
 * Javascript Functions
 * ES6 class
 * `props`: read only,  parent to child
+* [Extracting Components](https://reactjs.org/docs/components-and-props.html#extracting-components) 把 component 篩分成小單位，可以重用
 
 可接收 `props`，利用 `render` 回傳 view(React element) [轉換 smaple](https://babeljs.io/repl/#?presets=react&code_lz=DwEwlgbgBAxgNgQwM5IHIILYFMC8AiJACwHsAHUsAOwHMBaOMJAFzwD4AoKKYQgRlYDKJclWpQAMoyZQAZsQBOUAN6l5ZJADpKmLAF9gAej4cuwAK5wTXbg1YBJSswTV5mQ7c7XgtgOqEETEgAguTuYFamtgDyMBZmSGFWhhYchuAQrADc7EA)
 
