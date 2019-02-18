@@ -20,6 +20,7 @@ http://localhost:3000/
 * 使用 camelCase 命名 HTML 屬性，`className` JSX 會轉換 `<div className="App">` => `<div class="App">`
 * componet class 要大寫
 * HTML tag 要小寫
+* 具備 XSS 防護
 
 [Introducing JSX](https://reactjs.org/docs/introducing-jsx.html)
 
